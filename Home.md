@@ -7,7 +7,9 @@ Apuntes y proyectos realizados en el Curso Profesional de Arquitectura de Softwa
   - Desarrollo y Evaluación
   - Despliegue
   - Mantenimiento y Evolución
+
 De las etapas mencionadas, la salida de la etapa anterior es la entrada de la etapa siguiente.
+
 ## Análisis de Requerimientos
 Nace de un disparador, necesidad o idea. Se debe entender qué se va a construir
   - Qué es lo que vamos a resolver
@@ -15,10 +17,13 @@ Nace de un disparador, necesidad o idea. Se debe entender qué se va a construir
   - Análisis de documentación
 
 Return "Comprensión del problema"
+
 ## Diseño de la Solución
  - Abstracción
  - Modelado
+
 Se crea la propuesta de valor de las posibles soluciones en forma de modelos, herramientas y documentación.
+
 Return "Solución detallada"
 
 ## Desarrollo y Evolución
@@ -30,12 +35,14 @@ El programador va a estar implementando, programando la solución, creando testi
 Se creará un set de criterios de aceptación para evaluar si la solución es posible
 
 Return "Artefacto de Software"
+
 ## Despliegue
 Infraestructura y roles de operación para poner este artefacto a disponibilidad. Se necesita una estructura que soporte la aplicación, servidores, stores, etc.
  - Infraestructura
  - Operaciones
 
 Return "Software Disponible"
+
 ## Mantenimiento y Evolución
 Compuesta por **Desarrollo** y **Despliegue**, hay etapas de mantenimiento, bugs y actualización
  - Arreglo de errores
