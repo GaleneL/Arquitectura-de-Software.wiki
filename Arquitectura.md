@@ -17,12 +17,15 @@ En este estilo nos preocupamos cómo los datos van fluyendo de un punto a otro y
 ## Centradas en Datos
 Tendrá múltiples componentes y uno de ellos se enfocará en almacenar y tener disponibles a los datos para su uso y modificación.
  - Pizarrón: Es el componente central, es el centralizador de la información y cada componente se comunica con este componente central dando datos. Cuando el pizarrón se dé cuenta que todos los datos ya están completos puede este tener una salida específica.
+
 ![centrado en datos2](https://user-images.githubusercontent.com/86707868/198907446-ad222f82-dfcc-42ca-8b87-de9cd06c2f7e.jpg)
 
  - Centrado en base de datos: Aplicación que usan BBDD para cada componente. En vez de que los componentes se comuniquen entre sí para enviarse datos, se comunican a la base de datos para alojar ahí los datos y cualquier componente de manera independiente pueda consultarlos.
+
 ![centrado en datos](https://user-images.githubusercontent.com/86707868/198907453-36c4b7f1-23ad-459f-91ab-a03d6f8ef693.jpg)
 
  - Estilo repositorio: El almacenamiento de datos es pasivo y los clientes (componentes de software) son activos los cuales controlan la lógica del flujo de datos. Los componentes que participan analizan la base de datos por cambios a través de CRUD.
+
 ![repository_architecture_style](https://user-images.githubusercontent.com/86707868/198907543-1bf89a55-70d7-49cb-8716-c4e03dc2c6fb.jpg)
 
  - Sistema experto - Basado en reglas: Muy particular. Un componente cliente se comunicará con un componente que va a inferir las reglas y una vez sabiendo si es una regla o una consulta se comunicará con la base de datos de conocimiento.
