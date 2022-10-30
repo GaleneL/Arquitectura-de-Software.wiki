@@ -1,6 +1,3 @@
-# Arquitectura de Software
-Apuntes y proyectos realizados en el Curso Profesional de Arquitectura de Software
-
 # Etapas del Proceso de Desarrollo de Software
   - Análisis de Requerimientos
   - Diseño de la solución
