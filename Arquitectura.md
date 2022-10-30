@@ -12,7 +12,12 @@ En este caso los componentes hacen llamados a otros componentes y esperan una re
 ## Flujo de Datos
 En este estilo nos preocupamos cómo los datos van fluyendo de un punto a otro y no la secuencia de ejecución.
  - Lote secuencial: se ejecuta un bloque o proceso funcional y al terminar la salida de este bloque es la entrada del siguiente bloque.
+
+![lotesecuencial](https://user-images.githubusercontent.com/86707868/198907684-b8ddbdc9-2d0e-4a69-b1ff-a44393a75dfd.jpg)
+
  - Tubos y filtros: Continuamente el proceso recibe un conjunto de datos para procesarlos o filtrarlos y da como salida que pasa a otra etapa esos datos para continuar su procesamiento.
+
+![filtro](https://user-images.githubusercontent.com/86707868/198907699-08f04092-f8d5-4261-a4aa-f85559afd9da.jpg)
 
 ## Centradas en Datos
 Tendrá múltiples componentes y uno de ellos se enfocará en almacenar y tener disponibles a los datos para su uso y modificación.
