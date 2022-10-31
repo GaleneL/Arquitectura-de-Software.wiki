@@ -48,3 +48,7 @@ Estilos de arquitectura donde los componentes no tienen acoplamiento fuerte entr
  - Invocación explícita: Los componentes si se conocen entre sí pero siguen siendo independientes. 
 
 ![explicita](https://user-images.githubusercontent.com/86707868/198908406-5f25b694-2359-4489-8114-cf5b5105f63e.jpg)
+
+## Ventajas de Estilos
+![ventajas estilos](https://user-images.githubusercontent.com/86707868/198908581-a4457425-afe1-48a5-81c9-5720f094f6f0.JPG)
+
