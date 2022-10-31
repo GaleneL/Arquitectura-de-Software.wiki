@@ -36,3 +36,15 @@ Tendrá múltiples componentes y uno de ellos se enfocará en almacenar y tener 
  - Sistema experto - Basado en reglas: Muy particular. Un componente cliente se comunicará con un componente que va a inferir las reglas y una vez sabiendo si es una regla o una consulta se comunicará con la base de datos de conocimiento.
 
 Más información en [este enlace](https://www.tutorialspoint.com/software_architecture_design/data_centered_architecture.htm).
+
+# Componentes Independientes
+Estilos de arquitectura donde los componentes no tienen acoplamiento fuerte entre componentes.
+
+ - Invocación implícita: Los componentes pueden mandar mensajes entre sí sin saber exactamente a quién está mandando el mensaje. Existen un **bus de eventos** a los cuales algunos componentes introducen información y este bus de eventos notifica a otros componentes y lo reciben. El bus puede ser inteligente y decidir a qué componente notificar algún estado cambiante.
+
+![implicita](https://user-images.githubusercontent.com/86707868/198908216-74b71e48-04ba-44ce-81ee-d5d06dd15487.png)
+![implicita2](https://user-images.githubusercontent.com/86707868/198908245-5cc4b89e-20ce-4548-91fd-b010992c7b94.jpg)
+
+ - Invocación explícita: Los componentes si se conocen entre sí pero siguen siendo independientes. 
+
+![explicita](https://user-images.githubusercontent.com/86707868/198908406-5f25b694-2359-4489-8114-cf5b5105f63e.jpg)
